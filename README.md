@@ -10,14 +10,18 @@ The designs are from a [frontend mentor challenge](https://www.frontendmentor.io
 
 > Frontendmentor is a platform offering, some free and paywalled professional designs for frontend developers to create stunning projects.
 
-View my list of all solved Frontementor challenges [here](https://github.com/Av1-Lv5/Frontendmentor-challenges)
-
 ## Clone this?
 
 Follow these steps if you want to clone this and play around with the code.
 
 1. `pnpm i` if you want to use some other package manager like yarn or npm, delete the `pnpm-lock.yaml` file before doing so.
-2. Start tinkering.
+2. Remove the hidden `.git/` directory.
+3. Start tinkering.
+
+## Run Locally?
+
+1. `pnpm run watch`
+2. run local server for the index.html file
 
 ## Steps followed
 
